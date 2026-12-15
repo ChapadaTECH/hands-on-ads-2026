@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Roteiro da Chapada</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+      background: #f6f6f4; color: #0f2a4a; padding: 48px 20px;
+    }
+    main { max-width: 760px; margin: 0 auto; }
+    h1 { font-size: 40px; margin-bottom: 8px; }
+    .sub { opacity: .75; margin-bottom: 32px; line-height: 1.5; }
+    ul { list-style: none; display: grid; gap: 14px; }
+    li {
+      background: #fff; border-left: 6px solid #f2b705; border-radius: 12px;
+      padding: 18px 22px; box-shadow: 0 2px 10px rgba(15, 42, 74, .08);
+    }
+    li strong { display: block; font-size: 20px; }
+    li span { display: block; font-size: 14px; opacity: .7; margin: 2px 0 8px; }
+    footer { margin-top: 40px; font-size: 14px; opacity: .6; }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>Roteiro da Chapada</h1>
+    <p class="sub">Lugares do Piemonte da Diamantina que a nossa equipe indicaria a quem vem visitar.</p>
+
+    <ul id="lugares">
+      <!-- Cada pessoa adiciona UM <li> logo abaixo desta linha -->
+      <li>
+        <strong>Nome do lugar</strong>
+        <span>Cidade · indicado por @usuario</span>
+        Por que vale a visita, em uma ou duas frases.
+      </li>
+    </ul>
+
+    <footer>Equipe: ________ · Hands On ADS 2026 · Faculdade AGES | Jacobina</footer>
+  </main>
+</body>
+</html>
