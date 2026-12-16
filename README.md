@@ -19,12 +19,13 @@ Controle de versão · terminal e configuração · primeiro repositório (`init
 
 ## Mural da turma (extra)
 
-Quer treinar o fluxo de contribuir com um projeto que não é seu? Entre no mural com um **Pull Request** ([passo a passo](GUIA.md#extra--mural-da-turma-fork--pr)):
+Treine o fluxo de um time de verdade: a `main` é protegida e tudo entra por **Pull Request revisado por um colega** ([passo a passo](GUIA.md#extra--mural-da-turma-branch--pr)):
 
-1. Faça um **fork** deste repositório
+1. Clone este repositório (você precisa estar no time `turma-2026-2` da org)
 2. Crie a branch `participante/seu-usuario`
 3. Copie `participantes/_modelo.md` para `participantes/seu-usuario.md` e preencha
-4. Abra um Pull Request para a `main` daqui
+4. Faça push da branch, abra o PR para a `main` e peça a revisão de um colega
+5. Com 1 aprovação, faça o merge
 
 ---
 
