@@ -365,14 +365,40 @@ Repita a limpeza do Dia 1 (config, credencial e logout).
 
 ---
 
-## Extra · Mural da turma (fork + PR)
+## Extra · Mural da turma (branch + PR)
 
-Para treinar em casa o fluxo de contribuir com um projeto que **não é seu**:
+Treine o fluxo de um time de verdade: **ninguém mexe direto na `main`**. Tudo entra por Pull Request, revisado e aprovado por um colega.
 
-1. **Fork** deste repositório e clone o **seu** fork.
+> Você precisa estar no time `turma-2026-2` da org ChapadaTECH. Se o `push` der `403`, avise o professor.
+
+1. Clone o repositório da org (não precisa de fork):
+
+   ```bash
+   git clone https://github.com/ChapadaTECH/hands-on-ads-2026.git
+   cd hands-on-ads-2026
+   ```
+
 2. `git switch -c participante/seu-usuario`
 3. `cp participantes/_modelo.md participantes/seu-usuario.md` e preencha (não mexa em outros arquivos).
-4. `commit`, `git push -u origin participante/seu-usuario` e abra o PR para `ChapadaTECH/hands-on-ads-2026` (base: `main`).
+4. Suba a branch:
+
+   ```bash
+   git add participantes/seu-usuario.md
+   git commit -m "feat: adiciona participante seu-usuario"
+   git push -u origin participante/seu-usuario
+   ```
+
+5. No GitHub: **Compare & pull request** (base: `main`) → em **Reviewers**, escolha um colega → **Create pull request**.
+6. **Quem revisa:** **Files changed** → comente numa linha (**+**) ou **Review changes → Approve**.
+7. Ajustes: `commit` + `push` **na mesma branch** atualizam o PR. A aprovação anterior cai, então peça a revisão de novo.
+8. Com **1 aprovação** e os comentários resolvidos: **Merge pull request**. A branch é apagada sozinha. No terminal:
+
+   ```bash
+   git switch main
+   git pull
+   ```
+
+> `git push origin main` é recusado (`GH013: Repository rule violations`). Isso é de propósito: é a regra da `main` protegida, como em qualquer empresa.
 
 ## Para continuar
 
